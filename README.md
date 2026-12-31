@@ -20,7 +20,7 @@
 ║  LEVEL: 4rd Year (Advanced Scholar)                      ║
 ║  CLASS: Full-Stack Creator & MIS Strategist              ║
 ║  GUILD: SETEC Institute                                  ║
-║  SPECIALTY: Full-stack developer software engineer       ║
+║  SPECIALTY: Full-stack developer / software engineer       ║
 ║  STATUS: READY FOR RAID                                  ║
 ╚══════════════════════════════════════════════════════════╝
 </pre>
