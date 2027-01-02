@@ -20,7 +20,7 @@
 ║  LEVEL: 4rd Year (Advanced Scholar)                      ║
 ║  CLASS: Full-Stack Creator & MIS Strategist              ║
 ║  GUILD: SETEC Institute                                  ║
-║  SPECIALTY: Full-stack developer / software engineer     ║
+║  SPECIALTY: Full-stack developer software engineer       ║
 ║  STATUS: READY FOR RAID                                  ║
 ╚══════════════════════════════════════════════════════════╝
 </pre>
@@ -249,15 +249,14 @@ No complicated process. Just create, customize, and build your future.
 </p> -->
 
 
-<img alt="Nara view count" width="20%" src="https://komarev.com/ghpvc/?username=SovannaraHong&color=ff69b4&style=for-the-badge" />
-<br/>
+---
 
 
 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,27,12&height=120&section=footer&text=SHADOW+MONARCH&fontSize=20&fontColor=ffffff&animation=fadeIn"/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg"/>
 
 </div>
 
